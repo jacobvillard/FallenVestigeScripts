@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15cc361933ebcf34cb105dd0b3afbfcd, type: 3}
+  m_Name: Grenade
+  m_EditorClassIdentifier: 
+  id: 9
+  itemName: Grenade
+  description: Throwable
+  spriteIcon: {fileID: 21300000, guid: eb827a18a2067364eb610865853734d8, type: 3}
+  prefab: {fileID: 1734668728479082079, guid: 0e90da58faf63e2479cc67223d619d59, type: 3}
+  pickupPrefab: {fileID: 4736311051759768598, guid: b9e55bb48d675e445bbdf548c38ec7bd,
+    type: 3}
+  isConsumable: 0
+  maxStackSize: 3
+  btnColor: {r: 0.28627452, g: 0.28627452, b: 0.28627452, a: 1}
+  fireRate: 0
+  ammoCount: 1
+  soundRange: 0
+  criticalHitChance: 0
+  percentageIncrease: 0
+  attackCooldown: 2
+  damage: 200

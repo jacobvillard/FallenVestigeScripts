@@ -1,0 +1,853 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85cdd5decd3302341b263f94a34957e3, type: 3}
+  m_Name: SoundAssets
+  m_EditorClassIdentifier: 
+  audioClips:
+  - nameOfSound: ColtShoot
+    sound: {fileID: 8300000, guid: 1efa70abe84a41347b2ca849b2c97cfd, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: ColtMagIn
+    sound: {fileID: 8300000, guid: d23d6fba6592bb94f908f0f2063b82d8, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: ColtMagOut
+    sound: {fileID: 8300000, guid: b2afc61763790cf41b990ae4830494f7, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: ColtDryFire
+    sound: {fileID: 8300000, guid: 7edbc8b99798f634ca41ba469f922500, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: AkFire
+    sound: {fileID: 8300000, guid: b09b0d1e007c63e419507cc88eb2ac93, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: AkDryFire
+    sound: {fileID: 8300000, guid: 005d42277d9ca29459922da67e29a088, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: AkMagIn
+    sound: {fileID: 8300000, guid: 8e7aa199444cb7145a83ffe21ebd9f0f, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: AkMagOut
+    sound: {fileID: 8300000, guid: ca0a960a89ee4584fab8dc6320270b8b, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: MainMenuMusic
+    sound: {fileID: 8300000, guid: 02745fe933f97004c9b51755d6137d93, type: 3}
+    group: {fileID: -8362286289013786849, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 1
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Bush
+    sound: {fileID: 8300000, guid: 469c9a0fa4e341040924d2172b5b72c8, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 1
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: WoodBreak
+    sound: {fileID: 8300000, guid: c832e7d0ec9cfd14b8ac5220778711ef, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 1
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: ShotgunShoot
+    sound: {fileID: 8300000, guid: 8110eaafa0e1af64b9051271342fcbfc, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: ShotgunShellsOut
+    sound: {fileID: 8300000, guid: 92c2073b4d0a0a14a9b13a2406067035, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: ShotgunShellsIn
+    sound: {fileID: 8300000, guid: 2f3cb024131d30b4b92105817b53fd27, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: LaserShoot
+    sound: {fileID: 8300000, guid: 28b61aeda8bc2f64a87956d62abceeb6, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: LaserOverheat
+    sound: {fileID: 8300000, guid: 0ee0b24e2a5d01b47b97f91fe02ee0b6, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: torchToggle
+    sound: {fileID: 8300000, guid: 25722a362c2b2754ebabce17d25bfc49, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: knifeSwing
+    sound: {fileID: 8300000, guid: 8e5cdbffec7dfb64fa8ada491f4d7a61, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: healthStim
+    sound: {fileID: 8300000, guid: bf57738eef5d16e4a8e13604ad13afc2, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Clear House_REDONE
+    sound: {fileID: 8300000, guid: 38af8a0fcdb139545bb6a2341b2000c4, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Clear the bunker
+    sound: {fileID: 8300000, guid: 8517e92fd91d2974f9166d2ca8421abf, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Clear the Cave
+    sound: {fileID: 8300000, guid: 6302164bab3de364b8e938626ea9d1ab, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Enter the bunker_REDONE
+    sound: {fileID: 8300000, guid: 56e5b3da6bedf0345ac0d2bca3601462, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Enter the ship_REDONE
+    sound: {fileID: 8300000, guid: 2394be6517c324f4aa0bf18867cac09f, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Find a way inside_REDONE
+    sound: {fileID: 8300000, guid: c80b20a674f9740449289d69b45fb924, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Leave the House2_REDONE
+    sound: {fileID: 8300000, guid: 77ae14805ad9c8047a6facecaaf9f2c7, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Head towards the cave and venture in_REDONE
+    sound: {fileID: 8300000, guid: a04c32cfa8a876340a7aafd21ebd00f7, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Investigate the Crash site_REDONE
+    sound: {fileID: 8300000, guid: dafeb3e50cfafbe408c84a85a434fb71, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Leave the House2
+    sound: {fileID: 8300000, guid: b241e971664f5024da6225e6067a951b, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Pickup the Powercell_REDONE
+    sound: {fileID: 8300000, guid: 2c925ee185c6c5345992a32f987c0f6b, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: The dilemma_REDONE
+    sound: {fileID: 8300000, guid: d1fb57260507d17468f238536d7c1d19, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Place the Battery in the Holder_REDONE
+    sound: {fileID: 8300000, guid: 34e4dea2154ec1443b474495772ac0d6, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: 01_BeginningLine
+    sound: {fileID: 8300000, guid: b5a2a09f08b078247816994dca97bb28, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Clear the comm_REDONE
+    sound: {fileID: 8300000, guid: 4acaf55161e33ce4ca198cbf875462a8, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: CrawlerAttack2
+    sound: {fileID: 8300000, guid: 0bfbb59305c40dc42a0fd91f6eb528e3, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: CrawlerAttack4
+    sound: {fileID: 8300000, guid: 04806fd5d4db3364f9ee4d5627962f06, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: CrawlerAttack1
+    sound: {fileID: 8300000, guid: b2b3ded89023e1b4a9dc2089f32eb7f2, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: CrawlerAttack3
+    sound: {fileID: 8300000, guid: 4b80f0ff7bf24ac46946bd2c43943d1c, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: CrawlerChase2
+    sound: {fileID: 8300000, guid: de1a8e654103f7b4e9f37d85de61d0d4, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: CrawlerDeath
+    sound: {fileID: 8300000, guid: 250c025a21eeaf743b3ed10e059b873a, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: CrawlerIdle
+    sound: {fileID: 8300000, guid: cb9a3b3002d581042adc63d42540220a, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: CrawlerAggro
+    sound: {fileID: 8300000, guid: faa374e9b31357e45bb23ea82c468ba4, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerAttack1
+    sound: {fileID: 8300000, guid: af724a56eb121cb4caf9cb070b101c7f, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerAttack2
+    sound: {fileID: 8300000, guid: 99918e2c8a240b04e9a9635f0f236b79, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerAttack3
+    sound: {fileID: 8300000, guid: f3f1baf2b7344f3468a55abea3f00f68, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerAttack4
+    sound: {fileID: 8300000, guid: 54402fdd99567a642867c4b399064cf5, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerDeath
+    sound: {fileID: 8300000, guid: c30ea597b52a3c1498fd3bf1d9d06c0f, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerChase1
+    sound: {fileID: 8300000, guid: 0e1db6eed64b4b344859c802f7150cb7, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerChase2
+    sound: {fileID: 8300000, guid: 89c0c2152b897024484aa41bdc94f4b5, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerChase3
+    sound: {fileID: 8300000, guid: 12f38187d207a6643b3ffebb3231886c, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerChase4
+    sound: {fileID: 8300000, guid: 66af94e3dada9e84a90b3f50cd0c846d, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerHurt1
+    sound: {fileID: 8300000, guid: 019c9e67ae9337349aa0b0d8ecc4593c, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerHurt2
+    sound: {fileID: 8300000, guid: a4b1c28fb3f217d4e8f0f5e73fadcde4, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerIdle1
+    sound: {fileID: 8300000, guid: bb7de4f750971e543b02018fa5b6bb6f, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerIdle2
+    sound: {fileID: 8300000, guid: 6466d81c7401ad747b174b542a925711, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerIdle3
+    sound: {fileID: 8300000, guid: 31b389687551a2547b3d7d68de629b9f, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerSpawn
+    sound: {fileID: 8300000, guid: bf2c017604aa8ad44a13d0e4dcfc17c6, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: StalkerAggro
+    sound: {fileID: 8300000, guid: 4b5088cb8df05ce45ad6ef9df6028119, type: 3}
+    group: {fileID: 0}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaChase1
+    sound: {fileID: 8300000, guid: d03b200a0199f0141829aa913d676c36, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaChase2
+    sound: {fileID: 8300000, guid: 8c4d0daee44b2d046adcaec937a8f658, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaChase3
+    sound: {fileID: 8300000, guid: c17c4fff008850144be8ad9d60a68d45, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaHurt1
+    sound: {fileID: 8300000, guid: 68c306a800f8af045b4af0be2bfb8a89, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaHurt2
+    sound: {fileID: 8300000, guid: 80fb5db8569824b42a97928f3664c8ea, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaDeath
+    sound: {fileID: 8300000, guid: 9b3c9242d12201945960d1f03d4f489e, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaHurt4
+    sound: {fileID: 8300000, guid: ca87dc22964b32341bbcd75867e63d10, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaIdle1
+    sound: {fileID: 8300000, guid: 64dd7c26487ca2d489498b43727c1b3a, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaIdle2
+    sound: {fileID: 8300000, guid: 520f8adc5d79d33499fb44544ab6ec7c, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaIdle3
+    sound: {fileID: 8300000, guid: 821f3cf74c2f34c4b9f68172fee29cad, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaIdle4
+    sound: {fileID: 8300000, guid: efeb06b7adc0f0844b6608866ad2fb80, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaIdle5
+    sound: {fileID: 8300000, guid: 9c48857a7f45d3c4dae237c4155dff74, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaIdle6
+    sound: {fileID: 8300000, guid: 2b419b8294bd7754aac7f7a32752cccd, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaAttack1
+    sound: {fileID: 8300000, guid: 63fd63808cd0c724d9079db7e66e2f65, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaAttack2
+    sound: {fileID: 8300000, guid: 0c5a47f7e2942b04ca4d56a80387bf78, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaAttack3
+    sound: {fileID: 8300000, guid: 0c9d2d90682f3d14f8c17e855c48270d, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaAttack4
+    sound: {fileID: 8300000, guid: f0367984d4b638844a09b264053fe47b, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaAttack5
+    sound: {fileID: 8300000, guid: 6c6a6abb8c261c2439050bbd5a665c20, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaShoot1
+    sound: {fileID: 8300000, guid: 3330e1db6e84cfd4aaea4f0c6509acbf, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaShoot2
+    sound: {fileID: 8300000, guid: eb9d6a93215980c47b4c38a9d41bd74b, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaShoot3
+    sound: {fileID: 8300000, guid: 9680f9ea21345e749bd678c9a1ac9033, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaShoot4
+    sound: {fileID: 8300000, guid: ceaff9fd76a86b6448f43df28435fabe, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: HumzaShoot5
+    sound: {fileID: 8300000, guid: 12ed1b7870b625a4aaa578036c650488, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Catch em all_REDONE
+    sound: {fileID: 8300000, guid: a3691d18d5d37fe4696f7930aa312358, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: What I used to be_REDONE
+    sound: {fileID: 8300000, guid: c2fc06d96073825479117b5419b18bba, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Running
+    sound: {fileID: 8300000, guid: d956a86b99d9fb240a8daaba5d1394e8, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.1
+    soundCanLoop: 1
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Notification
+    sound: {fileID: 8300000, guid: a44d6948a64270242983edaa8d5dcb58, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.5
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Splash
+    sound: {fileID: 8300000, guid: 237c4671d1ccd8e4283daf9a84332d87, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.75
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: WoodBreak
+    sound: {fileID: 8300000, guid: c832e7d0ec9cfd14b8ac5220778711ef, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.5
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: PlayerDamaged
+    sound: {fileID: 8300000, guid: 20574cf49b0a7d147a78ea2e6f10640a, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.5
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: MainMenuTrack
+    sound: {fileID: 8300000, guid: 02745fe933f97004c9b51755d6137d93, type: 3}
+    group: {fileID: -8362286289013786849, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.1
+    soundCanLoop: 1
+    soundCanPlayOnAwake: 1
+    source: {fileID: 0}
+  - nameOfSound: BarrelHiss
+    sound: {fileID: 8300000, guid: 11b9facbfbd70c84c9179e0707bde414, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: BarrelExplosion
+    sound: {fileID: 8300000, guid: 4598c1b8830b38e45853ec882dcce223, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Pickup01
+    sound: {fileID: 8300000, guid: 2971a57dfedf5464f8b7d54cb86d7724, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.7
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Pickup02
+    sound: {fileID: 8300000, guid: 11fd7f100871d0d49a86ca0d8cb5fedb, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.7
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Pickup03
+    sound: {fileID: 8300000, guid: 5ef72bc8e7be21148a3da7b6ef29c1a3, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.7
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Axe01
+    sound: {fileID: 8300000, guid: 4fa6cdaa92158e04596b758f1cb45614, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.7
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Axe02
+    sound: {fileID: 8300000, guid: 250e1c5034e18cb499b26cb5d2827f15, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.7
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Axe03
+    sound: {fileID: 8300000, guid: cbe8677e31dc3c04ca4bbdac7f61a293, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.7
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Axe04
+    sound: {fileID: 8300000, guid: 7dd80a9183cd3354d889cd76a0e3c73c, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.7
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Axe05
+    sound: {fileID: 8300000, guid: 08b674dde7061dc49bc23566b207093e, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.7
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Rain
+    sound: {fileID: 8300000, guid: e5a252bf9e12742429a01687706a7ee4, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.3
+    soundCanLoop: 1
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: Campfire01
+    sound: {fileID: 8300000, guid: fb45288196da2954dad6effd3c3f32c1, type: 3}
+    group: {fileID: 0}
+    volumeOfSound: 0.75
+    soundCanLoop: 1
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: BunkerAmbience
+    sound: {fileID: 8300000, guid: 25beeea43a972c344b8184cc818fd409, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.1
+    soundCanLoop: 1
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: CaveAmbience
+    sound: {fileID: 8300000, guid: ebb1928e5cd9515448b53bf718694fa4, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.3
+    soundCanLoop: 1
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: MainAmbience
+    sound: {fileID: 8300000, guid: 2434bc6c49c6bd74583ebf88bd87b160, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.3
+    soundCanLoop: 1
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: SpaceshipAmbience
+    sound: {fileID: 8300000, guid: 0d534fb62d6cb24458cdc8e7f401cca5, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.3
+    soundCanLoop: 1
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}

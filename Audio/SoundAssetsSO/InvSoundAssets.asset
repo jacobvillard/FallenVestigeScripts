@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85cdd5decd3302341b263f94a34957e3, type: 3}
+  m_Name: InvSoundAssets
+  m_EditorClassIdentifier: 
+  audioClips:
+  - nameOfSound: InventoryFull
+    sound: {fileID: 8300000, guid: fb7cd7fdd9b3a8b4da767423b495a236, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 0.508
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: item1
+    sound: {fileID: 8300000, guid: 2971a57dfedf5464f8b7d54cb86d7724, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: item2
+    sound: {fileID: 8300000, guid: 11fd7f100871d0d49a86ca0d8cb5fedb, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}
+  - nameOfSound: item3
+    sound: {fileID: 8300000, guid: 5ef72bc8e7be21148a3da7b6ef29c1a3, type: 3}
+    group: {fileID: -2676570556939592384, guid: 29a35492f9d228e4e97741a7fb0da248,
+      type: 2}
+    volumeOfSound: 1
+    soundCanLoop: 0
+    soundCanPlayOnAwake: 0
+    source: {fileID: 0}

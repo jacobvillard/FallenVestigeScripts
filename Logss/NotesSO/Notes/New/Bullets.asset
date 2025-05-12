@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9224589d55bdf0419832b79d4c19d30, type: 3}
+  m_Name: Bullets
+  m_EditorClassIdentifier: 
+  logName: Bullets
+  logDescription: Bullets. A lot of them. We just needed to get the drop. We set
+    up a trap where we could get a good shot. and lured one in. The moment the shot
+    hit. it collapsed. Not dead, but weak. We took our chance. An axe through the
+    head finished the job. These things are stronger than us, but we can take them
+    down. One by one, Ambush by ambush.
+  isNote: 1
+  sprite: {fileID: 21300000, guid: c5c5d07c84d43af4599cc97e6b8a341f, type: 3}

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9224589d55bdf0419832b79d4c19d30, type: 3}
+  m_Name: BuriedFlashlight
+  m_EditorClassIdentifier: 
+  logName: Buried Flashlight
+  logDescription: "We went looking for him. found his flashlight, still on, half-buried
+    in the mud. No tracks, no blood. Just\u2026 gone. Like he was never there. The
+    others say we should stop looking. I can\u2019t. Not yet. This one was different
+    than the previous ones."
+  isNote: 1
+  sprite: {fileID: 21300000, guid: c5c5d07c84d43af4599cc97e6b8a341f, type: 3}

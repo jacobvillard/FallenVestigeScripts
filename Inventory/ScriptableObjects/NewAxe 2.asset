@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15cc361933ebcf34cb105dd0b3afbfcd, type: 3}
+  m_Name: NewAxe 2
+  m_EditorClassIdentifier: Assembly-CSharp::Weapon
+  id: 2
+  itemName: Axe
+  description: It chops things
+  spriteIcon: {fileID: 21300000, guid: 0c8375b2249ea5a499afd091da2eb577, type: 3}
+  prefab: {fileID: 6050315105924639256, guid: d16316d61a00df040b8eea29f2bd0c08, type: 3}
+  pickupPrefab: {fileID: 1808533033083992168, guid: 039ef4f8356e3f54e9b7c86b09b330c1,
+    type: 3}
+  isConsumable: 0
+  maxStackSize: 1
+  btnColor: {r: 0.28627452, g: 0.28627452, b: 0.28627452, a: 1}
+  fireRate: 0
+  ammoCount: 0
+  soundRange: 5
+  criticalHitChance: 0
+  percentageIncrease: 0
+  attackCooldown: 1
+  damage: 25

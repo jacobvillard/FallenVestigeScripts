@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9224589d55bdf0419832b79d4c19d30, type: 3}
+  m_Name: Lost Cause
+  m_EditorClassIdentifier: 
+  logName: Lost Cause
+  logDescription: "They are coming. Even here, we are not safe. Our only hope was
+    to hide in silence, but the lesser beings\u2014humans\u2014they make too much
+    noise. Know that our journey was one of desperation, not conquest.\u201D"
+  isNote: 0
+  sprite: {fileID: 21300000, guid: f43a97e67340b674eb31880541cd3de4, type: 3}

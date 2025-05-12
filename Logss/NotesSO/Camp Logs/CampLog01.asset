@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9224589d55bdf0419832b79d4c19d30, type: 3}
+  m_Name: CampLog01
+  m_EditorClassIdentifier: 
+  logName: Paranoia
+  logDescription: "Saw them again today. Not the regular ones. They were just\u2026
+    watching. Felt like they knew something we didn\u2019t. Reever says it\u2019s
+    just paranoia, but I know what I saw. They didn\u2019t move until we left."
+  isNote: 1
+  sprite: {fileID: 21300000, guid: c5c5d07c84d43af4599cc97e6b8a341f, type: 3}

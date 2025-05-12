@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9224589d55bdf0419832b79d4c19d30, type: 3}
+  m_Name: "They don\u2019t see like we do"
+  m_EditorClassIdentifier: 
+  logName: "They don\u2019t see like we do"
+  logDescription: "They don\u2019t see like we do. It\u2019s like they sense fear,
+    movement. Anything. One got Anna when she tried to run. The ones that are our
+    height hunt in packs. They stalk us, hunt us. We have to stay calm, still. Maybe
+    that\u2019s the key. Maybe that\u2019s how we survive. At least I know their
+    vision isn\u2019t as good as ours. "
+  isNote: 1
+  sprite: {fileID: 21300000, guid: c5c5d07c84d43af4599cc97e6b8a341f, type: 3}
